@@ -1,0 +1,8 @@
+
+{
+  "name": "Mummy da Dhaba",
+  "description": "Authentic home-cooked meal delivery service for office professionals, focusing on hygiene, taste, and corporate convenience.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
